@@ -38,7 +38,7 @@ At CaféAura, we believe every cup tells a story. From the first sip to the last
 
         </div>
 <div className="bg-primaryColor h-[7vh] flex justify-center items-center w-full text-paragraphColor">
-    <p>&#xA9; 2025 Copyright : Shaikh Zaeem Zahid </p>
+    <p>&#xA9; 2025 Copyright : Muhammad Shawaiz </p>
 </div>
         
 
